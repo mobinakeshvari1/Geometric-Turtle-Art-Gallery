@@ -16,5 +16,9 @@ This project is a collection of interactive Python scripts that generate algorit
 2. Clone this repository or download the `main.py` file.
 3. Run the script from your terminal:
    ```bash
-   4.Select an art piece from the menu and watch the magic happen! Click anywhere on the drawing window to close it and return to the menu.
-   python main.py
+   # Clone this repository
+git clone https://github.com/mobinakeshvari1/Geometric-Turtle-Art-Gallery.git
+# Navigate to the directory
+cd Geometric-Turtle-Art-Gallery
+# Run the script
+python main.py
